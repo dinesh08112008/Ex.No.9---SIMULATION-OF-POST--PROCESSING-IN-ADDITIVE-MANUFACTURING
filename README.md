@@ -49,6 +49,9 @@
 ![123_2](https://github.com/Sellakumar1987/Ex.No.9---SIMULATION-OF-POST--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/2801d001-e6cd-4b6c-9d5f-712067d3bc3c)
 
 ## Output:
+<img width="1077" height="806" alt="WhatsApp Image 2026-12-19 at 11 27 51 AM" src="https://github.com/user-attachments/assets/26590108-5a61-4a85-bc9d-76a0d82ce4f4" />
+<img width="1092" height="788" alt="WhatsApp Image 2026-12-19 at 11 27 51 AM (1)" src="https://github.com/user-attachments/assets/5483ec04-0bf7-405b-a2bc-9514a5dd89e0" />
+<img width="1056" height="782" alt="WhatsApp Image 2026-12-19 at 11 27 51 AM (2)" src="https://github.com/user-attachments/assets/924efc38-b3f7-43a9-ae02-9c78bdebce48" />
 
 ### Name:Dinesh.A
 ### Register Number:26013387
